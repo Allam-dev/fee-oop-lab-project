@@ -1,0 +1,14 @@
+/home/allam/Desktop/oop-lab-project/bin/Debug/net10.0/oop-lab-project
+/home/allam/Desktop/oop-lab-project/bin/Debug/net10.0/oop-lab-project.deps.json
+/home/allam/Desktop/oop-lab-project/bin/Debug/net10.0/oop-lab-project.runtimeconfig.json
+/home/allam/Desktop/oop-lab-project/bin/Debug/net10.0/oop-lab-project.dll
+/home/allam/Desktop/oop-lab-project/bin/Debug/net10.0/oop-lab-project.pdb
+/home/allam/Desktop/oop-lab-project/obj/Debug/net10.0/oop-lab-project.GeneratedMSBuildEditorConfig.editorconfig
+/home/allam/Desktop/oop-lab-project/obj/Debug/net10.0/oop-lab-project.AssemblyInfoInputs.cache
+/home/allam/Desktop/oop-lab-project/obj/Debug/net10.0/oop-lab-project.AssemblyInfo.cs
+/home/allam/Desktop/oop-lab-project/obj/Debug/net10.0/oop-lab-project.csproj.CoreCompileInputs.cache
+/home/allam/Desktop/oop-lab-project/obj/Debug/net10.0/oop-lab-project.dll
+/home/allam/Desktop/oop-lab-project/obj/Debug/net10.0/refint/oop-lab-project.dll
+/home/allam/Desktop/oop-lab-project/obj/Debug/net10.0/oop-lab-project.pdb
+/home/allam/Desktop/oop-lab-project/obj/Debug/net10.0/oop-lab-project.genruntimeconfig.cache
+/home/allam/Desktop/oop-lab-project/obj/Debug/net10.0/ref/oop-lab-project.dll
